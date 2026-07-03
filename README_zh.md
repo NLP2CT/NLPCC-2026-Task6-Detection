@@ -21,6 +21,7 @@
 
 ## 最新消息
 
+- [ 2025.06.22 ] 📢 最终排行榜已发布！详见[成绩](#成绩)部分。系统论文征集现已开启 — 详见[论文征集](#论文征集)。
 - [ 2025.06.16 ] 🏆 第二阶段（封闭评测）现已开启！[测试数据](https://github.com/NLP2CT/NLPCC-2026-Task6-Detection/tree/main/data/testp2.json)已开放。提交截止时间：**2026年6月20日 23:59（GMT+8）**。
 - [ 2025.06.05 ] 🚀 第一阶段（开放评测）现已开启！[测试数据](https://github.com/NLP2CT/NLPCC-2026-Task6-Detection/blob/main/data/testp1.json)和 [Codabench 评测平台](https://www.codabench.org/competitions/16946)已开放。
 - [ 2025.05.08 ] 🔄 我们更新了数据集，将数据内的 MGT 统一修正为 LGT，以和文档对应。其他没有任何改变，原来训练集中的 MGT 即是 LGT（标签为 2）。带来不便和困惑表示抱歉。
@@ -29,7 +30,7 @@
 
 ## 数据集
 
-本次任务的训练集主要采样和改编自 CUDRT（TIST 2026）公开数据集（中文子集：基于前25%token续写））；第一阶段测试集（开放评测）现已发布，第二阶段测试集（封闭评测）将在赛事后期陆续发布。评测数据集在 DetectRL 基准（NeurIPS 2024）框架基础上扩展构建，包含多种生成模型和领域数据，以保证评测场景的真实性与挑战性。
+本次任务的训练集主要采样和改编自 CUDRT（TIST 2026）公开数据集（中文子集：基于前25%token续写））；第一、二阶段测试集均取自 ACL 2026 录用论文 DetectRL-X 的中文数据集。评测数据集在 DetectRL 基准（NeurIPS 2024）框架基础上扩展构建，包含多种生成模型和领域数据，以保证评测场景的真实性与挑战性。
 
 **训练集**
 
@@ -40,6 +41,8 @@
 训练数据可以在以下 Github 文件夹链接中找到：
 
 - Github link: https://github.com/NLP2CT/NLPCC-2026-Task6-Detection/tree/main/data
+
+带标签的完整测试数据（第一阶段和第二阶段）及官方打分脚本已开源，可用于结果分析、对照实验和基线复现。
 
 **测试集（第一阶段）**
 
@@ -142,6 +145,49 @@
 | 2026年6月16日 | 第二阶段测试数据发布（封闭评测） |
 | 2026年6月20日 | 第二阶段提交截止 |
 | 2026年6月22日 | 最终排行榜公布，征集系统报告和会议论文 |
+| 2026年7月17日 | 系统论文提交截止 |
+
+---
+
+## 成绩
+
+本次共享任务共收到 **41 支队伍** 报名，为 NLPCC 2026 全部共享任务中报名人数最多的赛道。其中完成 Codabench 平台注册的队伍共 **29 支**，开放评测阶段提交有效成绩的队伍共 **23 支**，参与第二阶段封闭评测的队伍共 **13 支**。
+
+前五名队伍及宏平均 F1 成绩：
+
+| 名次 | 队伍 | 单位 | 宏平均 F1 |
+| :--- | :--- | :--- | :--- |
+| 1 | Evil-Detect | 中国科学院信息工程研究所 | 0.8888 |
+| 2 | Tele_StrarAGI | 中国电信人工智能公司星辰通用人工智能实验室 | 0.8393 |
+| 3 | 希望都队 | 郑州大学 | 0.7745 |
+| 4 | ZZUNLP_Zhao | 郑州大学 | 0.7475 |
+| 5 | CEDAR | 北京理工大学 | 0.7299 |
+
+完整排名请查看 [Codabench](https://www.codabench.org/competitions/16946/#/results-tab)。
+
+---
+
+## 论文征集
+
+系统报告与会议论文征集工作现已正式启动。本次任务共有 **7 篇** 邀请论文收录名额，录用论文将收录于 Springer LNAI 系列 NLPCC 2026 会议英文论文集。
+
+**邀请投稿：** 前 5 名队伍获正式邀请提交系统论文。
+
+**公开投稿：** 面向所有符合资格的报名队伍额外开放 **2 个** 论文征集名额。
+
+**投稿资格：** 仅在开放评测或封闭评测阶段提交过有效成绩的队伍具备投稿资格。
+
+**论文提交细则：**
+
+- **语言：** 仅限英文。
+- **格式：** LNCS 排版格式（支持 LaTeX 或 Word 模板）。
+- **篇幅：** 全文上限 12 页，参考文献与附录一并计入。
+- **文件格式：** PDF。
+- **提交渠道：** [OpenReview](https://openreview.net/group?id=ccf.org/NLPCC/2026/Shared_Tasks)。
+- **截止时间：** 2026年7月17日 03:59 PM UTC-0（请以 NLPCC 官方通知为准）。
+- **官方说明：** [http://tcci.ccf.org.cn/conference/2026/shared-tasks/](http://tcci.ccf.org.cn/conference/2026/shared-tasks/)
+
+**特别说明：** 获得邀请不保证自动录用。若受邀论文质量不达标，组委会有权从公开投稿中择优替代。
 
 ---
 
@@ -219,6 +265,16 @@
   volume={37},
   pages={100369--100401},
   year={2024}
+}
+```
+
+```
+@inproceedings{wu2026detectrlx,
+  title={DetectRL-X: Benchmarking LLM-Generated Text Detection in Cross-Domain, Cross-Lingual, and Cross-Model Scenarios},
+  author={Wu, Junchao and Zhan, Runzhe and Wong, Derek F. and Yang, Shu and Yang, Xinyi and Yuan, Yulin and Chao, Lidia S.},
+  booktitle={Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics},
+  year={2026},
+  note={ACL 2026}
 }
 ```
 

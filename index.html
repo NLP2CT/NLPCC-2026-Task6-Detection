@@ -487,6 +487,7 @@
         <section class="section card" aria-label="Latest News">
           <h2>Latest News</h2>
           <ul class="org-list">
+            <li>[ 2025.06.22 ] 📢 Final leaderboard released! See <a href="#results">Results</a> section. Call for system papers is now open — see <a href="#call-for-papers">Call for Papers</a> for details.</li>
             <li>[ 2025.06.16 ] 🏆 Phase 2 (closed evaluation) is now open! The <a class="link" href="https://github.com/NLP2CT/NLPCC-2026-Task6-Detection/tree/main/data/testp2.json" target="_blank" rel="noreferrer">test data</a> is available. Submission deadline: <strong>June 20, 2026, 23:59 (GMT+8)</strong>.</li>
             <li>[ 2025.06.12 ] 🏆 Phase 2 will open on June 16. The Phase 1 submission deadline has been extended to June 15, 2026, 23:59 (GMT+8).</li>
             <li>[ 2025.06.05 ] 🚀 Phase 1 (open evaluation) is now open! The <a class="link" href="https://github.com/NLP2CT/NLPCC-2026-Task6-Detection/blob/main/data/testp1.json" target="_blank" rel="noreferrer">test data</a> and <a class="link" href="https://www.codabench.org/competitions/16946" target="_blank" rel="noreferrer">Codabench evaluation platform</a> are available.</li>
@@ -520,7 +521,7 @@
         <section class="section card" aria-label="Dataset">
           <h2>Dataset</h2>
           <p>
-            The training set for this task is primarily sampled and adapted from the CUDRT (TIST 2026) dataset (Chinese subset: Complete 25 ratio). Both the Phase 1 test set (open evaluation) and Phase 2 test set (closed evaluation) are now available. The evaluation dataset is extended and constructed based on the DetectRL benchmark (NeurIPS 2024) framework, containing multiple generation models and domain data to ensure the authenticity and challenge of the evaluation scenarios.
+            The training set for this task is primarily sampled and adapted from the CUDRT (TIST 2026) dataset (Chinese subset: Complete 25 ratio). The Phase 1 and Phase 2 test sets are derived from the Chinese split of the DetectRL-X benchmark (ACL 2026). The evaluation dataset is extended and constructed based on the DetectRL benchmark (NeurIPS 2024) framework, containing multiple generation models and domain data to ensure the authenticity and challenge of the evaluation scenarios.
           </p>
           <h3>Training Set</h3>
           <p>
@@ -535,6 +536,9 @@
             <li>Phase 1 Test Data: <a class="link" href="https://github.com/NLP2CT/NLPCC-2026-Task6-Detection/blob/main/data/testp1.json" target="_blank" rel="noreferrer">testp1.json</a></li>
             <li>Phase 2 Test Data: <a class="link" href="https://github.com/NLP2CT/NLPCC-2026-Task6-Detection/tree/main/data/testp2.json" target="_blank" rel="noreferrer">testp2.json</a></li>
           </ul>
+          <p>
+            The fully labeled test data (Phase 1 &amp; Phase 2) and official scoring scripts are now publicly available for result analysis, ablation experiments, and baseline reproduction.
+          </p>
           <h3>Data Restrictions</h3>
           <p>
             To support the development of detection systems, participants are allowed to perform data processing and augmentation based on the provided training data, but no external additional new datasets may be introduced.
@@ -596,7 +600,45 @@
             <tr><td>June 16, 2026</td><td>Phase 2 test data release (closed evaluation)</td></tr>
             <tr><td>June 20, 2026</td><td>Phase 2 submission deadline</td></tr>
             <tr><td>June 22, 2026</td><td>Final leaderboard released and call for system reports and conference papers</td></tr>
+            <tr><td>July 17, 2026</td><td>System paper submission deadline</td></tr>
           </table>
+        </section>
+
+        <section class="section card" aria-label="Results" id="results">
+          <h2>Results</h2>
+          <p>
+            This shared task received registrations from <strong>41 teams</strong>, making it the most highly subscribed shared task across all NLPCC 2026 shared tasks. <strong>29 teams</strong> completed registration on the Codabench platform, <strong>23 teams</strong> submitted valid results for Phase 1, and <strong>13 teams</strong> participated in Phase 2.
+          </p>
+          <table class="schedule-table">
+            <tr><th>Rank</th><th>Team</th><th>Affiliation</th><th>Macro F1</th></tr>
+            <tr><td>1</td><td>Evil-Detect</td><td>Institute of Information Engineering, CAS</td><td>0.8888</td></tr>
+            <tr><td>2</td><td>Tele_StrarAGI</td><td>Star General AI Lab, China Telecom AI Company</td><td>0.8393</td></tr>
+            <tr><td>3</td><td>Xiwangdoudui</td><td>Zhengzhou University</td><td>0.7745</td></tr>
+            <tr><td>4</td><td>ZZUNLP_Zhao</td><td>Zhengzhou University</td><td>0.7475</td></tr>
+            <tr><td>5</td><td>CEDAR</td><td>Beijing Institute of Technology</td><td>0.7299</td></tr>
+          </table>
+          <p>Full rankings are available on <a class="link" href="https://www.codabench.org/competitions/16946/#/results-tab" target="_blank" rel="noreferrer">Codabench</a>.</p>
+        </section>
+
+        <section class="section card" aria-label="Call for Papers" id="call-for-papers">
+          <h2>Call for Papers</h2>
+          <p>
+            Submissions for system and conference papers are now open. This task has a total quota of <strong>7 invited paper slots</strong> for publication in the NLPCC 2026 conference proceedings (Springer LNAI series).
+          </p>
+          <p><strong>Invited Submissions:</strong> The top 5 teams are formally invited to submit system papers describing their methodologies.</p>
+          <p><strong>Open Submissions:</strong> <strong>2 additional paper slots</strong> are open to all eligible registered teams for original methodological or analytical papers.</p>
+          <p><strong>Eligibility:</strong> Only teams that submitted valid results in Phase 1 or Phase 2 qualify.</p>
+          <h3>Paper Guidelines</h3>
+          <ul class="org-list">
+            <li><strong>Language:</strong> English only.</li>
+            <li><strong>Format:</strong> LNCS format (LaTeX or Word templates).</li>
+            <li><strong>Page limit:</strong> 12 pages including references and appendices.</li>
+            <li><strong>File format:</strong> PDF.</li>
+            <li><strong>Submission portal:</strong> <a class="link" href="https://openreview.net/group?id=ccf.org/NLPCC/2026/Shared_Tasks" target="_blank" rel="noreferrer">OpenReview</a>.</li>
+            <li><strong>Deadline:</strong> July 17, 2026, 03:59 PM UTC-0 (please confirm with the official NLPCC announcement).</li>
+            <li><strong>Official guidelines:</strong> <a class="link" href="http://tcci.ccf.org.cn/conference/2026/shared-tasks/" target="_blank" rel="noreferrer">http://tcci.ccf.org.cn/conference/2026/shared-tasks/</a>.</li>
+          </ul>
+          <p><strong>Important:</strong> An invitation does not guarantee acceptance. The organizing committee reserves the right to replace invited papers with high-quality open submissions if quality standards are not met.</p>
         </section>
 
         <section class="section card" aria-label="Organizers">
@@ -680,6 +722,17 @@
 }</code></pre>
           </div>
           <div class="ref-entry">
+            <div class="ref-title">DetectRL-X: Benchmarking LLM-Generated Text Detection in Cross-Domain, Cross-Lingual, and Cross-Model Scenarios</div>
+            <div class="ref-meta">Wu, Junchao; Zhan, Runzhe; Wong, Derek F.; Yang, Shu; Yang, Xinyi; Yuan, Yulin; Chao, Lidia S. · <em>Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics</em> · 2026 · ACL 2026</div>
+            <pre class="bibtex"><code>@inproceedings{wu2026detectrlx,
+  title={DetectRL-X: Benchmarking LLM-Generated Text Detection in Cross-Domain, Cross-Lingual, and Cross-Model Scenarios},
+  author={Wu, Junchao and Zhan, Runzhe and Wong, Derek F. and Yang, Shu and Yang, Xinyi and Yuan, Yulin and Chao, Lidia S.},
+  booktitle={Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics},
+  year={2026},
+  note={ACL 2026}
+}</code></pre>
+          </div>
+          <div class="ref-entry">
             <div class="ref-title">Overview of the NLPCC 2025 Shared Task 1: LLM-Generated Text Detection</div>
             <div class="ref-meta">Wu, Junchao; Zhan, Runzhe; Wang, Qianli; Yuan, Yulin; Chao, Lidia S; Wong, Derek F · <em>CCF International Conference on Natural Language Processing and Chinese Computing</em> · 2025 · pp. 263–274</div>
             <pre class="bibtex"><code>@inproceedings{wu2025overview,
@@ -739,6 +792,7 @@
         <section class="section card" aria-label="最新消息">
           <h2>最新消息</h2>
           <ul class="org-list">
+            <li>[ 2025.06.22 ] 📢 最终排行榜已发布！详见<a href="#results-zh">成绩</a>部分。系统论文征集现已开启 — 详见<a href="#call-for-papers-zh">论文征集</a>。</li>
             <li>[ 2025.06.16 ] 🏆 第二阶段（封闭评测）现已开启！<a class="link" href="https://github.com/NLP2CT/NLPCC-2026-Task6-Detection/tree/main/data/testp2.json" target="_blank" rel="noreferrer">测试数据</a>已开放。提交截止时间：<strong>2026年6月20日 23:59（GMT+8）</strong>。</li>
             <li>[ 2025.06.12 ] 🏆 第二阶段将于 6月16日 开启。第一阶段提交截止时间已延长至 2026年6月15日 23:59（GMT+8）。</li>
             <li>[ 2025.06.05 ] 🚀 第一阶段（开放评测）现已开启！<a class="link" href="https://github.com/NLP2CT/NLPCC-2026-Task6-Detection/blob/main/data/testp1.json" target="_blank" rel="noreferrer">测试数据</a>和 <a class="link" href="https://www.codabench.org/competitions/16946" target="_blank" rel="noreferrer">Codabench 评测平台</a>已开放。</li>
@@ -758,7 +812,7 @@
         <section class="section card" aria-label="数据集">
           <h2>数据集</h2>
           <p>
-            本次任务的训练集主要采样和改编自 CUDRT（TIST 2026）公开数据集（中文子集：基于前25%token续写））；第一阶段测试集（开放评测）和第二阶段测试集（封闭评测）现已开放。评测数据集在 DetectRL 基准（NeurIPS 2024）框架基础上扩展构建，包含多种生成模型和领域数据，以保证评测场景的真实性与挑战性。
+            本次任务的训练集主要采样和改编自 CUDRT（TIST 2026）公开数据集（中文子集：基于前25%token续写））；第一、二阶段测试集均取自 ACL 2026 录用论文 DetectRL-X 的中文数据集。评测数据集在 DetectRL 基准（NeurIPS 2024）框架基础上扩展构建，包含多种生成模型和领域数据，以保证评测场景的真实性与挑战性。
           </p>
           <h3>训练集</h3>
           <p>
@@ -773,6 +827,9 @@
             <li>第一阶段测试数据: <a class="link" href="https://github.com/NLP2CT/NLPCC-2026-Task6-Detection/blob/main/data/testp1.json" target="_blank" rel="noreferrer">testp1.json</a></li>
             <li>第二阶段测试数据: <a class="link" href="https://github.com/NLP2CT/NLPCC-2026-Task6-Detection/tree/main/data/testp2.json" target="_blank" rel="noreferrer">testp2.json</a></li>
           </ul>
+          <p>
+            带标签的完整测试数据（第一阶段和第二阶段）及官方打分脚本已开源，可用于结果分析、对照实验和基线复现。
+          </p>
           <h3>数据限制</h3>
           <p>
             为了支持检测系统的开发，允许参赛者在提供的训练数据基础上进行数据处理和增强，但不得引入外部额外的、新的数据集。
@@ -834,7 +891,45 @@
             <tr><td>2026年6月16日</td><td>第二阶段测试数据发布（封闭评测）</td></tr>
             <tr><td>2026年6月20日</td><td>第二阶段提交截止</td></tr>
             <tr><td>2026年6月22日</td><td>最终排行榜公布，征集系统报告和会议论文</td></tr>
+            <tr><td>2026年7月17日</td><td>系统论文提交截止</td></tr>
           </table>
+        </section>
+
+        <section class="section card" aria-label="成绩" id="results-zh">
+          <h2>成绩</h2>
+          <p>
+            本次共享任务共收到 <strong>41 支队伍</strong> 报名，为 NLPCC 2026 全部共享任务中报名人数最多的赛道。其中完成 Codabench 平台注册的队伍共 <strong>29 支</strong>，开放评测阶段提交有效成绩的队伍共 <strong>23 支</strong>，参与第二阶段封闭评测的队伍共 <strong>13 支</strong>。
+          </p>
+          <table class="schedule-table">
+            <tr><th>名次</th><th>队伍</th><th>单位</th><th>宏平均 F1</th></tr>
+            <tr><td>1</td><td>Evil-Detect</td><td>中国科学院信息工程研究所</td><td>0.8888</td></tr>
+            <tr><td>2</td><td>Tele_StrarAGI</td><td>中国电信人工智能公司星辰通用人工智能实验室</td><td>0.8393</td></tr>
+            <tr><td>3</td><td>希望都队</td><td>郑州大学</td><td>0.7745</td></tr>
+            <tr><td>4</td><td>ZZUNLP_Zhao</td><td>郑州大学</td><td>0.7475</td></tr>
+            <tr><td>5</td><td>CEDAR</td><td>北京理工大学</td><td>0.7299</td></tr>
+          </table>
+          <p>完整排名请查看 <a class="link" href="https://www.codabench.org/competitions/16946/#/results-tab" target="_blank" rel="noreferrer">Codabench</a>。</p>
+        </section>
+
+        <section class="section card" aria-label="论文征集" id="call-for-papers-zh">
+          <h2>论文征集</h2>
+          <p>
+            系统报告与会议论文征集工作现已正式启动。本次任务共有 <strong>7 篇</strong> 邀请论文收录名额，录用论文将收录于 Springer LNAI 系列 NLPCC 2026 会议英文论文集。
+          </p>
+          <p><strong>邀请投稿：</strong>前 5 名队伍获正式邀请提交系统论文。</p>
+          <p><strong>公开投稿：</strong>面向所有符合资格的报名队伍额外开放 <strong>2 个</strong> 论文征集名额。</p>
+          <p><strong>投稿资格：</strong>仅在开放评测或封闭评测阶段提交过有效成绩的队伍具备投稿资格。</p>
+          <h3>论文提交细则</h3>
+          <ul class="org-list">
+            <li><strong>语言：</strong>仅限英文。</li>
+            <li><strong>格式：</strong>LNCS 排版格式（支持 LaTeX 或 Word 模板）。</li>
+            <li><strong>篇幅：</strong>全文上限 12 页，参考文献与附录一并计入。</li>
+            <li><strong>文件格式：</strong>PDF。</li>
+            <li><strong>提交渠道：</strong><a class="link" href="https://openreview.net/group?id=ccf.org/NLPCC/2026/Shared_Tasks" target="_blank" rel="noreferrer">OpenReview</a>。</li>
+            <li><strong>截止时间：</strong>2026年7月17日 03:59 PM UTC-0（请以 NLPCC 官方通知为准）。</li>
+            <li><strong>官方说明：</strong><a class="link" href="http://tcci.ccf.org.cn/conference/2026/shared-tasks/" target="_blank" rel="noreferrer">http://tcci.ccf.org.cn/conference/2026/shared-tasks/</a>。</li>
+          </ul>
+          <p><strong>特别说明：</strong>获得邀请不保证自动录用。若受邀论文质量不达标，组委会有权从公开投稿中择优替代。</p>
         </section>
 
         <section class="section card" aria-label="组织者">
@@ -914,6 +1009,17 @@
   volume={37},
   pages={100369--100401},
   year={2024}
+}</code></pre>
+          </div>
+          <div class="ref-entry">
+            <div class="ref-title">DetectRL-X: Benchmarking LLM-Generated Text Detection in Cross-Domain, Cross-Lingual, and Cross-Model Scenarios</div>
+            <div class="ref-meta">Wu, Junchao; Zhan, Runzhe; Wong, Derek F.; Yang, Shu; Yang, Xinyi; Yuan, Yulin; Chao, Lidia S. · <em>Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics</em> · 2026 · ACL 2026</div>
+            <pre class="bibtex"><code>@inproceedings{wu2026detectrlx,
+  title={DetectRL-X: Benchmarking LLM-Generated Text Detection in Cross-Domain, Cross-Lingual, and Cross-Model Scenarios},
+  author={Wu, Junchao and Zhan, Runzhe and Wong, Derek F. and Yang, Shu and Yang, Xinyi and Yuan, Yulin and Chao, Lidia S.},
+  booktitle={Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics},
+  year={2026},
+  note={ACL 2026}
 }</code></pre>
           </div>
           <div class="ref-entry">
