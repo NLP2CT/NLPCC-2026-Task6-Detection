@@ -269,12 +269,17 @@ The following are references related to this shared task. If your research uses 
 ```
 
 ```bibtex
-@inproceedings{wu2026detectrlx,
-  title={DetectRL-X: Benchmarking LLM-Generated Text Detection in Cross-Domain, Cross-Lingual, and Cross-Model Scenarios},
-  author={Wu, Junchao and Zhan, Runzhe and Wong, Derek F. and Yang, Shu and Yang, Xinyi and Yuan, Yulin and Chao, Lidia S.},
-  booktitle={Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics},
-  year={2026},
-  note={ACL 2026}
+@inproceedings{wu-etal-2026-detectrl,
+    title = "{DetectRL-X}: Towards Reliable Multilingual and Real-World {LLM}-Generated Text Detection",
+    author = "Wu, Junchao and Liu, Yefeng and Zhu, Chenyu and Zhang, Hao and Wu, Zeyu and Shi, Tianqi and Du, Yichao and Wang, Longyue and Luo, Weihua and Su, Jinsong and Wong, Derek F.",
+    booktitle = "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    month = jul,
+    year = "2026",
+    address = "San Diego, California, United States",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.acl-long.1773/",
+    doi = "10.18653/v1/2026.acl-long.1773",
+    pages = "38247--38294"
 }
 ```
 
